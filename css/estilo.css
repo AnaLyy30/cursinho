@@ -1,0 +1,17 @@
+h1{
+    text-align: center;
+    background-color: rgb(230, 120, 120);
+}
+body{
+    background-color: rgba(87, 156, 177, 0.61);
+}
+.titu{
+    text-align: center;
+}
+.sobre{
+ background-color: rgb(226, 79, 79);
+}
+h2{
+    background-color: rgb(226, 79, 79);
+    text-align: center;
+}
